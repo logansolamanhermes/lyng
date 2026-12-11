@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="700" viewBox="0 0 1600 700" role="img">
+<rect width="1600" height="700" fill="#EDE0D4"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#EDE0D4">FIG 09.1 — CO-BRAND LOCKUP</text>
+<text x="64" y="120" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#582F0E" text-anchor="start" font-weight="400">CORRECT — HORIZONTAL</text>
+<line x1="115" y1="155" x2="115" y2="225" stroke="#582F0E" stroke-width="4"/><ellipse cx="93" cy="170" rx="14" ry="6" fill="#EDE0D4" transform="rotate(30 93 170)"/><ellipse cx="137" cy="170" rx="14" ry="6" fill="#582F0E" transform="rotate(-30 137 170)"/><ellipse cx="93" cy="196" rx="14" ry="6" fill="#EDE0D4" transform="rotate(30 93 196)"/><ellipse cx="137" cy="196" rx="14" ry="6" fill="#582F0E" transform="rotate(-30 137 196)"/><circle cx="115" cy="155" r="4" fill="#EDE0D4"/>
+<text textLength="300" lengthAdjust="spacingAndGlyphs" x="200" y="222" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="96" letter-spacing="-3" fill="#582F0E" text-anchor="start" font-weight="700">LYNG</text>
+<text x="512" y="180" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" fill="#582F0E">®</text>
+<rect x="560" y="145" width="2" height="90" fill="#582F0E"/>
+<text x="561" y="270" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.5" fill="#6E4A2C" text-anchor="middle" font-weight="400">1 PT · 1 PORTAL-HEIGHT</text>
+<rect x="610" y="160" width="70" height="70" fill="none" stroke="#582F0E" stroke-width="2"/>
+<text x="700" y="215" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="64" letter-spacing="-3" fill="#582F0E" text-anchor="start" font-weight="700">PARTNER</text>
+<text x="64" y="320" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E4A2C" text-anchor="start" font-weight="400">LYNG AT 1.2X · PARTNER AT 1.0X · LYNG FIRST, ALWAYS</text>
+<text x="64" y="380" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#582F0E" text-anchor="start" font-weight="400">STACKED VARIANT — LYNG TOP</text>
+<line x1="88" y1="407" x2="88" y2="453" stroke="#582F0E" stroke-width="3"/><ellipse cx="74" cy="417" rx="10" ry="4" fill="#EDE0D4" transform="rotate(30 74 417)"/><ellipse cx="102" cy="417" rx="10" ry="4" fill="#582F0E" transform="rotate(-30 102 417)"/><ellipse cx="74" cy="434" rx="10" ry="4" fill="#EDE0D4" transform="rotate(30 74 434)"/><ellipse cx="102" cy="434" rx="10" ry="4" fill="#582F0E" transform="rotate(-30 102 434)"/><circle cx="88" cy="407" r="3" fill="#EDE0D4"/>
+<text x="150" y="446" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="64" letter-spacing="-3" fill="#582F0E" text-anchor="start" font-weight="700">LYNG</text>
+<line x1="64" y1="480" x2="500" y2="480" stroke="#582F0E" stroke-width="1"/>
+<rect x="64" y="510" width="48" height="48" fill="none" stroke="#582F0E" stroke-width="2"/>
+<text x="130" y="544" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="48" letter-spacing="-3" fill="#582F0E" text-anchor="start" font-weight="700">PARTNER</text>
+<text x="900" y="380" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#EDE0D4" text-anchor="start" font-weight="400">EQUAL SIZING — PROHIBITED</text>
+<line x1="924" y1="407" x2="924" y2="453" stroke="#582F0E" stroke-width="3"/><ellipse cx="910" cy="417" rx="10" ry="4" fill="#EDE0D4" transform="rotate(30 910 417)"/><ellipse cx="938" cy="417" rx="10" ry="4" fill="#582F0E" transform="rotate(-30 938 417)"/><ellipse cx="910" cy="434" rx="10" ry="4" fill="#EDE0D4" transform="rotate(30 910 434)"/><ellipse cx="938" cy="434" rx="10" ry="4" fill="#582F0E" transform="rotate(-30 938 434)"/><circle cx="924" cy="407" r="3" fill="#EDE0D4"/>
+<text x="980" y="446" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="48" letter-spacing="-3" fill="#582F0E" text-anchor="start" font-weight="700">LYNG</text>
+<rect x="1300" y="410" width="40" height="40" fill="none" stroke="#582F0E" stroke-width="2"/>
+<text x="1350" y="444" font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-size="48" letter-spacing="-3" fill="#582F0E" text-anchor="start" font-weight="700">PARTNER</text>
+<line x1="880" y1="400" x2="1536" y2="580" stroke="#EDE0D4" stroke-width="4"/>
+<text x="900" y="620" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#EDE0D4" text-anchor="start" font-weight="400">PROHIBITED — EQUAL SIZING</text>
+<text x="64" y="680" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E4A2C" text-anchor="start" font-weight="400">MIN. WIDTH 120 PX DIGITAL / 40 MM PRINT · CLEAR SPACE 1 PORTAL-HEIGHT AROUND COMPOSITE</text>
+</svg>
