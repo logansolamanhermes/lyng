@@ -1,6 +1,6 @@
 ---
 title: Color & Brand Volume
-updated: v1.0
+updated: v1.4
 file: 05-color-volume.md
 ---
 # COLOR & BRAND VOLUME
@@ -68,7 +68,7 @@ For alerts, drop mechanics, and storm correspondence.
 - No photography. No grids. No texture.
 - One message per surface. The surface is the message.
 
-> **High volume sample:** every word on this line is set in bone on Bone at 80/20 — the only permitted reversal in the system.
+> **High volume sample:** every word on this line is set in Bone on Heather Purple at 75/15/10 — the only permitted reversal in the system.
 
 ## LEGAL STANDING OF COLOUR NAMES
 

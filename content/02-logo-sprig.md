@@ -1,6 +1,6 @@
 ---
 title: Logo & The Heather-Sprig Icon Portal
-updated: v1.0
+updated: v1.4
 file: 02-logo-sprig.md
 ---
 # LOGO & THE HEATHER-SPRIG ICON PORTAL

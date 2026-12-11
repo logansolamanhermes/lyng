@@ -54,7 +54,7 @@ PAGES = [
 CFG = {
     "title": "LYNG® Brand Identity Guidelines",
     "mantra": "HEATHLAND.",
-    "version": "SYSTEM v1.0",
+    "version": "SYSTEM v1.4",
     "copyright": "2026 LYNG®. All geometry reserved.",
     "editBase": "https://github.com/logansolamanhermes/lyng/edit/main/content/",
     "feedback": "https://github.com/logansolamanhermes/lyng/issues/new?labels=feedback",
@@ -294,13 +294,16 @@ def render_page(slug, num, title, group, cfg, search_json):
         p_at = article.find("<p>", h1_end)
         if p_at != -1:
             article = article[:p_at] + '<p class="lede">' + article[p_at + 3:]
-    h1_text = _strip_tags(re.search(r"<h1[^>]*>(.*?)</h1>", article, flags=re.S).group(1))
+    # NOTE (11 Dec 2026): H1/TOC text comes out of md_to_html already entity-escaped
+    # (e.g. "&" -> "&amp;"), so unescape BEFORE _html.escape re-escapes it downstream,
+    # otherwise titles/crumbs render as "&amp;amp;" (double-escape bug found live 11 Dec 2026).
+    h1_text = _html.unescape(_strip_tags(re.search(r"<h1[^>]*>(.*?)</h1>", article, flags=re.S).group(1)))
     page_title = h1_text or meta.get("title", title)
 
     # TOC from h2/h3.
     toc_items = []
     for hm in re.finditer(r'<h([23]) id="([^"]+)">(.*?)</h[23]>', article, flags=re.S):
-        lvl, hid, inner = hm.group(1), hm.group(2), _strip_tags(hm.group(3))
+        lvl, hid, inner = hm.group(1), hm.group(2), _html.unescape(_strip_tags(hm.group(3)))
         toc_items.append(
             f'<li class="lvl{lvl}"><a href="#{hid}">{_html.escape(inner)}</a></li>'
         )
@@ -381,7 +384,7 @@ def render_page(slug, num, title, group, cfg, search_json):
 <link rel="stylesheet" href="assets/css/lyng.css">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23EDE0D4'/%3E%3Cline x1='16' y1='28' x2='16' y2='8' stroke='%23582F0E' stroke-width='2'/%3E%3Cellipse cx='11' cy='12' rx='4' ry='2.5' fill='%23656D4A' transform='rotate(-30 11 12)'/%3E%3Cellipse cx='21' cy='12' rx='4' ry='2.5' fill='%23656D4A' transform='rotate(30 21 12)'/%3E%3Cellipse cx='11' cy='20' rx='4' ry='2.5' fill='%23656D4A' transform='rotate(-30 11 20)'/%3E%3Cellipse cx='21' cy='20' rx='4' ry='2.5' fill='%23656D4A' transform='rotate(30 21 20)'/%3E%3C/svg%3E">
 </head>
-<body data-root="" data-page="{slug}" data-title="{_html.escape(title)}">
+<body class="layout-heath" data-root="" data-page="{slug}" data-title="{_html.escape(title)}">
 <a class="skip" href="#article">Skip to content</a>
 
 <header class="masthead">
@@ -394,7 +397,7 @@ def render_page(slug, num, title, group, cfg, search_json):
   <div id="socials" style="display:flex;gap:2px">{soc_html}</div>
 </header>
 
-<div class="shell">
+<div class="shell shell-heath">
   <aside class="sidebar" id="sidebar" aria-label="Guidelines navigation">
     <div id="navlist">{nav_html}</div>
     <div class="sys">
